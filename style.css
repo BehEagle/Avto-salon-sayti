@@ -1,0 +1,401 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.37)), url(https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/rollsroycemotorcars_com/phantom-100/page-components/phantom-ext/phantom-ext-in-detail/D-IMG-02-PEXT100-DETAIL.jpg/jcr:content/renditions/cq5dam.web.1920.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.navbar{
+    width: 85%;
+    display: flex;
+    position: relative;
+    padding: 36px 0px;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+}
+.logo{
+    width: 200px;
+    cursor: pointer;
+}
+li{
+    list-style: none;
+    display: inline-block;
+    margin: 0px 25px;
+    position: relative;
+    transition: all .5s;
+}
+li a{
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 20px;
+   
+
+}
+.content{
+    width: 100%;
+    top: 50%;
+    position: absolute;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 60px;
+    word-spacing: 25px;
+
+}
+.content p{
+    font-size:25px;
+    font-weight: 700;
+    margin: 20px;
+}
+#btn{
+    width: 200px;
+    padding: 16px 0;
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: all .5s;
+}
+#btn:hover{
+    color: red;
+    border-color: red;
+    border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+    transform: scale(1.1);
+    transition: all .5s;
+}
+li:hover{
+    color: red;
+    transform: scale(1.2);
+    transition: all .5s;
+}
+li a:hover{
+    color: red;
+}
+
+
+/*===================================================*/
+/* 2-qism */
+
+.card-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.ytimg.com/vi/FXPNJGwFx9A/maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    display: flex;
+   
+}
+.card-container{
+   
+   display: flex;
+    align-items: center;
+   gap: 70px;
+    
+}
+.card{
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/videos/thumbnails/originals/36/45/bd/3645bd16d43723c3c48edd8407bf1ec3.0000000.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: all 0.9s;
+}
+    
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    border-color: transparent;
+    border: 2px solid red;
+    border-radius: 25px;
+    color: #fff;
+}
+.card h1{
+    
+    transition: all 0.9s;
+    text-align: center;
+color: transparent;
+}
+.card:hover{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://images.hdqwalls.com/download/rolls-royce-phantom-ewb-oribe-8k-m7-1440x2560.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card:hover .card-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: inline;
+}
+.card:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+
+}
+.card:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+    color: green;
+}
+
+/* ============================================================ */
+
+.card1{
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://brabus.ru/upload/iblock/608/6087210a4318bbf1c85b0a074f1b16cc.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: all 0.9s;
+}
+    
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    border-color: transparent;
+    border: 2px solid red;
+    border-radius: 25px;
+    color: #fff;
+}
+.card1 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+
+}
+.card1:hover{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/736x/2f/6e/93/2f6e93b0a57313b5af94fc1acd828b99.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card1:hover .card-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: inline;
+}
+.card1:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+
+}
+.card1:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+    color: green;
+}
+/* ===================================================================================================================== */
+.card2{
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/originals/84/27/6e/84276e9c8e9859b769c7da8b9081d5f5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: all 0.9s;
+}
+    
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    border-color: transparent;
+    border: 2px solid red;
+    border-radius: 25px;
+    color: #fff;
+}
+.card2 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+
+}
+.card2:hover{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/474x/3b/86/63/3b8663428def9e3ba13ecefeac090679.jpg?nii=t);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card2:hover .card-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: inline;
+}
+.card2:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+
+}
+.card2:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+    color: green;
+}
+/* =========================================================================================================== */
+.card3{
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/474x/8f/c2/57/8fc2570a5caf68831d65257a7e27c6cc.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: all 0.9s;
+}
+    
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    border-color: transparent;
+    border: 2px solid red;
+    border-radius: 25px;
+    color: #d01c1c;
+    background-color: transparent;
+}
+.card3 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+
+}
+.card3:hover{
+     background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.pinimg.com/originals/38/6e/d3/386ed3409b36f4a7f8679bf70de7d8f8.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card3:hover .card-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: inline;
+}
+.card3:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+
+}
+.card3:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+    color: green;
+}
